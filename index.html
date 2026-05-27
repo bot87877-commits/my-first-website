@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>排版練習</title>
+    <style>
+        h2{
+            color: forestgreen;
+            font-size:28px
+        }
+        button{
+            background-color: orange;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 這是一個大箱子，我們用 style 讓它變成橫向排版 -->
+    <div style="display: flex; background-color: #f0f0f0; padding: 20px; border-radius: 10px;">
+        
+        <!-- 左邊放圖片 -->
+        <div style="margin-right: 20px;">
+            <img src="https://www.placekittens.com/200/300" alt="貓咪" style="border-radius: 50%;">
+        </div>
+
+        <!-- 右邊放文字介紹 -->
+        <div>
+            <h2>第一個標籤</h2>
+            <p style="color: #666;">這裡是用 Flexbox 語法做出來的排版。圖片在左邊，文字在右邊</p>
+            <button>了解更多</button>
+        </div>
+        <hr>
+        <div>
+            <h2>第二個標籤</h2>
+            <button>按鈕二</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
